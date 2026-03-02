@@ -11,7 +11,7 @@
 
     <h3>Alertas de notificación</h3>
     
-    <h2>Estilo Ios</h2>
+    <h2>Estilo IoS</h2>
 
     <button onclick="Toast.show('¡Hola desde el botón!', { type: 'ios' })">Mostrar Toast</button>
 
@@ -25,8 +25,15 @@
 
     <h2>Estilo Android</h2>
 
-    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android', status: 'error' })">Mostrar Toast Android</button>
+    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android' })">Mostrar Toast</button>
 
+    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android', status: 'success' })">Success</button>
+
+    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android', status: 'info' })">Info</button>
+
+    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android', status: 'error' })">Error</button>
+
+    <button onclick="Toast.show('¡Hola desde el botón!', { type: 'android', status: 'warning' })">Warning</button>
 
 
     <script src="alerts.js"></script>
